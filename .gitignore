@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+# Virtual Environment
+venv/
+env/
+ENV/
+.venv/
+
+# IDE
+.vscode/
+.idea/
+
+# Output & Data
+violations/
+*.mp4
+*.avi
+*.mov
+*.pt
+
+# OS
+.DS_Store
+Thumbs.db
